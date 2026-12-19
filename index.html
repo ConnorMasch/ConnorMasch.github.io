@@ -5,40 +5,57 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#191a1c);--ink:light-dark(#17181a,#f1f0ec);--soft:light-dark(#55585d,#b4b6ba);--plate:light-dark(#e9eaeb,#26282b);--line:light-dark(#c9cbce,#45484d);--gold:#d9b465;--red:#a52f2b;--mark:light-dark(#a52f2b,#ee7f78)}
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#111214);--card:light-dark(#fff,#1a1c1f);--ink:light-dark(#141518,#f2f1ed);--soft:light-dark(#5a5d63,#b0b3b8);--line:light-dark(#e2e0d9,#2e3136);--gold:#f2b61b;--goldink:light-dark(#8a6200,#f2b61b);--dark:#0f1012;--shadow:0 1px 2px rgba(0,0,0,.05),0 12px 32px -12px rgba(0,0,0,.18)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:118%;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4.6vw,48px)}h3{font-size:21px;line-height:1.2}
-p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}img{display:block;max-width:100%}
-.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px,calc((100vw - 1240px)/2))}
-figure{margin:0}figcaption{font-size:14.5px;color:var(--soft);padding-top:10px;max-width:60ch}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+h1,h2,h3{font-stretch:112%;font-weight:700;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,46px);display:flex;align-items:center;gap:14px}h2::before{content:"";width:36px;height:6px;background:var(--gold);border-radius:3px;flex:none}
+h3{font-size:24px;line-height:1.15}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}img{display:block;max-width:100%}
+.band{padding-block:clamp(48px,6vw,88px);padding-inline:max(5vw,16px,calc((100vw - 1200px)/2))}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 max(5vw,16px,calc((100vw - 1200px)/2));min-height:60px;background:rgba(15,16,18,.92);backdrop-filter:blur(10px);color:#fff}
+.brand{font-weight:700;font-stretch:112%;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px}.brand::before{content:"";width:12px;height:12px;background:var(--gold);border-radius:3px;transform:rotate(45deg)}
+nav{display:flex;gap:4px;font-size:15px;font-weight:600}nav a{text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 12px;border-radius:8px;transition:background .15s,color .15s}nav a:hover{background:rgba(255,255,255,.1);color:var(--gold)}
+.hero{background:var(--dark);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(40px,6vw,88px);background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 0);background-size:26px 26px}
+.intro{display:grid;gap:20px;align-content:center}
+.kick{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(46px,7vw,84px);line-height:.98}
+.intro p.lede{font-size:clamp(18px,1.7vw,21px);line-height:1.45;max-width:40ch;color:#d9dadd}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s,border-color .15s}
+.btn.go{background:var(--gold);color:#17130a}.btn.go:hover{transform:translateY(-2px);background:#ffc93a}
+.btn.alt{border:1.5px solid rgba(255,255,255,.35);color:#fff}.btn.alt:hover{transform:translateY(-2px);border-color:var(--gold);color:var(--gold)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0;list-style:none}.facts li{font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.shot{border-radius:18px;overflow:hidden;background:#eef0f6;box-shadow:0 30px 70px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.1);transform:rotate(-1.2deg)}.shot img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+.list{display:grid;gap:clamp(20px,2.6vw,32px);margin-top:clamp(24px,3vw,40px);counter-reset:p}
+.proj{counter-increment:p;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,3.4vw,48px);padding:clamp(18px,2.4vw,30px);background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.proj:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.06),0 22px 44px -16px rgba(0,0,0,.26)}
+.list>.proj:nth-of-type(even)>.main{order:2}
+.proj .main>img,.proj .main>a>img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#eef0f6;border-radius:12px}
+.proj .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}.proj .thumbs img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#eef0f6;border-radius:10px;border:1px solid var(--line);transition:transform .15s}.proj .thumbs a:hover img{transform:scale(1.04)}
+.proj .txt{display:grid;gap:12px;align-content:center}
+.proj .sub{font-size:13px;font-weight:700;color:var(--goldink);text-transform:uppercase;letter-spacing:.08em;display:flex;align-items:center;gap:10px}
+.list>.proj .sub::before{content:counter(p,decimal-leading-zero);font-size:13px;color:#17130a;background:var(--gold);border-radius:6px;padding:2px 7px;letter-spacing:0}
+.proj ul{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}.proj ul:not(.tags) li{padding-left:22px;position:relative}.proj ul:not(.tags) li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.tags,.proj ul.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;padding:0;list-style:none}.tags li{font-size:13px;font-weight:600;padding:4px 11px;background:var(--bg);border:1px solid var(--line);border-radius:999px}
+.small{grid-template-columns:repeat(3,minmax(0,1fr));display:grid;gap:clamp(16px,2vw,24px)}.small .proj{grid-template-columns:minmax(0,1fr);border-top:5px solid var(--gold)}.small .proj .txt{align-content:start}.small h3{font-size:20px}
+.sk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px clamp(28px,5vw,72px);border-top:1px solid var(--line)}.sk>div{display:grid;gap:14px;align-content:start}.sk h2{margin-bottom:10px}
+.sk>div>div{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:14px 18px}.sk h3{font-size:17px;margin-bottom:4px}.sk p{color:var(--soft);font-size:16px}
+.end{background:var(--dark);color:#fff;display:grid;gap:22px;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 0);background-size:26px 26px}.end .cta{margin:0}
+@media(max-width:820px){.hero,.proj,.small,.sk{grid-template-columns:minmax(0,1fr)}.list>.proj:nth-of-type(even)>.main{order:0}.shot{transform:none}nav a{padding:0 8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.proj:hover,.btn:hover{transform:none}}
+@media print{@page{size:Letter;margin:0.4in}:root{color-scheme:light}body{font-size:11.5px;background:#fff}.top{display:none}.band{padding:14px 0}.hero{padding:22px;border-radius:12px;gap:22px}.shot{transform:none}h1{font-size:40px}h2{font-size:24px}h3{font-size:16px}.list{gap:10px;margin-top:12px}.proj{break-inside:avoid;padding:12px;box-shadow:none;border-radius:12px}.list>.proj{grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr)}.proj .main>img,.proj .main>a>img{aspect-ratio:16/10!important}.proj .thumbs{gap:6px;margin-top:6px}.list>.proj:nth-of-type(even)>.main{order:0}.sk{break-before:auto}.sk>div{gap:6px}.proj ul{gap:3px}.small{gap:10px}.sk>div>div{padding:8px 12px;break-inside:avoid}.sk{padding-top:14px}.end{padding:16px 22px;border-radius:12px;break-inside:avoid}.btn{min-height:32px;padding:0 14px}}
 </style></head><body>
-<style>
-.hero{background:var(--gold);color:#17130a;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
-.intro{padding:24px clamp(20px,4vw,56px) clamp(32px,5vw,64px) max(5vw,16px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;gap:22px}
-nav{display:flex;flex-wrap:wrap;gap:0 20px;font-size:15px;font-weight:600}nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
-h1{font-size:clamp(40px,6vw,52px);margin-top:auto}.intro p{font-size:19px;line-height:1.45;max-width:36ch}
-.hero>img{width:100%;height:100%;min-height:min(60vh,520px);object-fit:cover;object-position:40% 50%}
-.list{display:grid;gap:0}.proj{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px clamp(28px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
-.proj .main img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#f2f2f2}
-.proj .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}.proj .thumbs img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#f2f2f2}
-.proj .txt{display:grid;gap:12px;align-content:start}.proj .sub{font-size:14px;font-weight:600;color:var(--mark);text-transform:uppercase;letter-spacing:.05em}
-.proj ul{margin:0;padding-left:20px;display:grid;gap:6px}.proj ul.tags{display:flex;padding:0}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;padding:0;list-style:none}.tags li{font-size:13px;font-weight:600;padding:3px 9px;border:1px solid var(--line);border-radius:999px}
-.small{grid-template-columns:repeat(3,minmax(0,1fr));display:grid;gap:0 clamp(28px,4vw,56px)}.small .proj{grid-template-columns:minmax(0,1fr)}
-.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(28px,5vw,72px);background:var(--plate)}.sk>div{display:grid;gap:18px;align-content:start}
-.end{background:var(--red);color:#fff;display:grid;gap:14px}.end p{font-size:19px}.end a{display:inline-flex;min-height:44px;align-items:center;font-weight:600}.end a:focus-visible{outline-color:#fff}
-@media(max-width:760px){.hero,.proj,.small,.sk{grid-template-columns:minmax(0,1fr)}.hero>img{min-height:0;height:auto;aspect-ratio:92/64}}
-@media print{@page{size:Letter;margin:0.4in}:root{color-scheme:light}body{font-size:11.5px}.band{padding:14px 0}nav{display:none}.hero>img{min-height:0;height:240px}.intro{padding:20px}h2{font-size:24px}.proj{break-inside:avoid;padding:14px 0}.proj .main img{aspect-ratio:16/10}.sk{padding:14px 20px}.end{padding:12px 20px}.end a{min-height:0}}
-</style>
-<header class="hero"><div class="intro">
-<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top"><a class="brand" href="#top">Connor Masch</a>
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
+<header class="hero band" id="top"><div class="intro">
+<p class="kick">Mechanical engineering and physics &#183; VCU</p>
 <h1>Connor Masch</h1>
-<p>Mechanical engineering and physics student at VCU. 3D CAD, FEA, turbomachinery, robotics and machine shop work.</p>
-<p>Looking for a mechanical engineering internship or co-op.</p>
-</div><img src="img/v3_deployed.jpg" width="1600" height="902" style="object-position:50% 40%" alt="De-orbit kit with its square sail deployed above a satellite"></header>
+<p class="lede">I design parts in 3D CAD, check them with FEA and hand calculations, and build them. Looking for a mechanical engineering internship or co-op.</p>
+<div class="cta"><a class="btn go" href="#projects">See my projects</a><a class="btn alt" href="mailto:connormasch@proton.me">Email me</a></div>
+<ul class="facts"><li>2nd place, ProjComp 2026</li><li>Presenter, Virginia Robotics Symposium 2026</li><li>Eagle Scout</li></ul>
+</div><div class="shot"><img src="img/v3_deployed.jpg" width="1600" height="902" style="object-position:50% 40%" alt="De-orbit kit with its square sail deployed above a satellite"></div></header>
 <main><section class="band" id="projects"><h2>Projects</h2><div class="list">
 
 <article class="proj"><div class="main"><img src="img/v3_ontarget.jpg" width="1216" height="704" alt="De-orbit kit gripping a satellite's adapter ring with four arms"><div class="thumbs"><a href="img/v3_cutaway.jpg"><img src="img/v3_cutaway.jpg" style="object-fit:contain;background:#eef0f6" alt="Labeled cutaway of the kit"></a><img src="img/v3_stowed.jpg" style="object-fit:contain;background:#eef0f6" alt="Kit stowed with arms folded"><img src="img/v3_deployed.jpg" alt="Sail deployed above the satellite"></div></div>
@@ -67,7 +84,6 @@ h1{font-size:clamp(40px,6vw,52px);margin-top:auto}.intro p{font-size:19px;line-h
 <li>I helped with the version 3 design and the control sub-team's work.</li>
 <li>Wrote design change reports for the team to review.</li></ul>
 <ul class="tags"><li>SolidWorks</li><li>Onshape</li><li>ESP32</li></ul></div></article>
-</div>
 
 <article class="proj"><div class="main"><a href="img/tj_arch.jpg"><img style="object-fit:contain;aspect-ratio:16/9;height:auto;background:#fff" src="img/tj_arch.jpg" width="2000" height="1125" alt="Turbojet layout with station numbers"></a><div class="thumbs"><a href="img/tj_mollier.jpg"><img src="img/tj_mollier.jpg" style="object-fit:contain;background:#fff" alt="Real Brayton cycle on a Mollier diagram"></a><a href="img/tj_comp.jpg"><img src="img/tj_comp.jpg" style="object-fit:contain;background:#fff" alt="Compressor stage velocity triangles"></a><a href="img/tj_turb.jpg"><img src="img/tj_turb.jpg" style="object-fit:contain;background:#fff" alt="Turbine stage velocity triangles"></a></div></div>
 <div class="txt"><p class="sub">EGMN 585 Turbomachinery &#183; Summer 2026</p><h3>Turbojet cycle and stage design</h3>
@@ -95,7 +111,7 @@ h1{font-size:clamp(40px,6vw,52px);margin-top:auto}.intro p{font-size:19px;line-h
 
 <section class="band sk" id="skills"><div><h2>Skills</h2>
 <div><h3>3D CAD and analysis</h3><p>SolidWorks, Onshape, Fusion 360, Siemens NX (learning), AutoCAD, Ansys, MATLAB, Excel</p></div>
-<div><h3>Engineering</h3><p>Drawing creation and reading, component design, GD&amp;T, destructive testing, root cause analysis</p></div>
+<div><h3>Engineering</h3><p>Engineering drawing creation, component design, GD&amp;T, destructive testing, root cause analysis</p></div>
 <div><h3>Shop</h3><p>Manual mill and lathe, assembly, part inspection, 3D printing, laser cutting, soldering</p></div>
 <div><h3>Code</h3><p>Python, ROS 2, ESP32 microcontrollers</p></div>
 <div><h3>Communication</h3><p>Technical writing, poster and lecture presentations, teaching 3D design workshops</p></div></div>
@@ -103,5 +119,5 @@ h1{font-size:clamp(40px,6vw,52px);margin-top:auto}.intro p{font-size:19px;line-h
 <div><h3>Virginia Commonwealth University</h3><p>BS in Mechanical Engineering and Physics, minor in Aerospace Engineering. Expected 2028.</p></div>
 <div><h3>J. Sargeant Reynolds Community College</h3><p>AS in Mechanical Engineering.</p></div></div></section></main>
 <footer class="band end" id="contact"><h2>Contact</h2>
-<div><a href="mailto:connormasch@proton.me">connormasch@proton.me</a><br><a href="https://www.linkedin.com/in/connor-masch">linkedin.com/in/connor-masch</a><br><a href="https://github.com/ConnorMasch">github.com/ConnorMasch</a></div></footer>
+<div class="cta"><a class="btn go" href="mailto:connormasch@proton.me">connormasch@proton.me</a><a class="btn alt" href="https://www.linkedin.com/in/connor-masch">LinkedIn</a><a class="btn alt" href="https://github.com/ConnorMasch">GitHub</a></div></footer>
 </body></html>
