@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="description" content="Connor Masch, mechanical engineering and physics student at VCU. CAD, FEA, robotics and turbomachinery projects.">
+<title>Connor Masch engineering portfolio</title>
+<meta name="claude:search" content="Mechanical engineering student portfolio website. It lists projects with photos and short bullet points: a clamp-on drag sail kit for removing space debris, with CAD renders, Ansys animations, hand calculations and a de-orbit time chart. Also covers a robot lane camera placement study, race car and FEA projects, skills, education and contact links. Gold, white and red, one scrolling page.">
+<meta name="description" content="Mechanical engineering projects by Connor Masch: turbine rotor dynamics, root cause analysis, CAD, FEA, robotics and fabrication.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191a1c);--ink:light-dark(#17181a,#f1f0ec);--soft:light-dark(#55585d,#b4b6ba);--plate:light-dark(#e9eaeb,#26282b);--line:light-dark(#c9cbce,#45484d);--gold:#d9b465;--red:#a52f2b;--mark:light-dark(#a52f2b,#ee7f78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:118%;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4.6vw,48px)}h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}img{display:block;max-width:100%}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px,calc((100vw - 1240px)/2))}
+figure{margin:0}figcaption{font-size:14.5px;color:var(--soft);padding-top:10px;max-width:60ch}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{background:var(--gold);color:#17130a;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.intro{padding:24px clamp(20px,4vw,56px) clamp(32px,5vw,64px) max(5vw,16px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;gap:22px}
+nav{display:flex;flex-wrap:wrap;gap:0 20px;font-size:15px;font-weight:600}nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(40px,6vw,52px);margin-top:auto}.intro p{font-size:19px;line-height:1.45;max-width:36ch}
+.hero>img{width:100%;height:100%;min-height:min(60vh,520px);object-fit:cover;object-position:40% 50%}
+.list{display:grid;gap:0}.proj{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px clamp(28px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
+.proj .main img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#f2f2f2}
+.proj .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}.proj .thumbs img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#f2f2f2}
+.proj .txt{display:grid;gap:12px;align-content:start}.proj .sub{font-size:14px;font-weight:600;color:var(--mark);text-transform:uppercase;letter-spacing:.05em}
+.proj ul{margin:0;padding-left:20px;display:grid;gap:6px}.proj ul.tags{display:flex;padding:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;padding:0;list-style:none}.tags li{font-size:13px;font-weight:600;padding:3px 9px;border:1px solid var(--line);border-radius:999px}
+.small{grid-template-columns:repeat(3,minmax(0,1fr));display:grid;gap:0 clamp(28px,4vw,56px)}.small .proj{grid-template-columns:minmax(0,1fr)}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(28px,5vw,72px);background:var(--plate)}.sk>div{display:grid;gap:18px;align-content:start}
+.end{background:var(--red);color:#fff;display:grid;gap:14px}.end p{font-size:19px}.end a{display:inline-flex;min-height:44px;align-items:center;font-weight:600}.end a:focus-visible{outline-color:#fff}
+@media(max-width:760px){.hero,.proj,.small,.sk{grid-template-columns:minmax(0,1fr)}.hero>img{min-height:0;height:auto;aspect-ratio:92/64}}
+@media print{@page{size:Letter;margin:0.4in}:root{color-scheme:light}body{font-size:11.5px}.band{padding:14px 0}nav{display:none}.hero>img{min-height:0;height:240px}.intro{padding:20px}h2{font-size:24px}.proj{break-inside:avoid;padding:14px 0}.proj .main img{aspect-ratio:16/10}.sk{padding:14px 20px}.end{padding:12px 20px}.end a{min-height:0}}
+</style>
+<header class="hero"><div class="intro">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>Connor Masch</h1>
+<p>Mechanical engineering and physics student at VCU. CAD, FEA, robotics and machine shop work.</p>
+<p>Looking for a mechanical engineering internship or co-op.</p>
+</div><img src="img/v3_deployed.jpg" width="1600" height="902" style="object-position:50% 40%" alt="De-orbit kit with its square sail deployed above a satellite"></header>
+<main><section class="band" id="projects"><h2>Projects</h2><div class="list">
+
+<article class="proj"><div class="main"><img src="img/v3_ontarget.jpg" width="1216" height="704" alt="De-orbit kit gripping a satellite's adapter ring with four arms"><div class="thumbs"><a href="img/v3_cutaway.jpg"><img src="img/v3_cutaway.jpg" style="object-fit:contain;background:#eef0f6" alt="Labeled cutaway of the kit"></a><img src="img/v3_stowed.jpg" style="object-fit:contain;background:#eef0f6" alt="Kit stowed with arms folded"><img src="img/v3_deployed.jpg" alt="Sail deployed above the satellite"></div></div>
+<div class="txt"><p class="sub">ProjComp 2026 &#183; 2nd place</p><h3>Space debris de-orbiter</h3>
+<ul><li>Designed a clamp-on kit that grabs a dead satellite's adapter ring and opens a drag sail to pull it out of orbit.</li>
+<li>Four arms grip with MR fluid pads held by electropermanent magnets, so the grip needs no power.</li>
+<li>Full assembly in CAD: Z-folded sail pack, boom spool, avionics, battery and a burn-wire release.</li>
+<li>Checked the grip and sail size with hand calculations and FEA in Ansys.</li></ul>
+<ul class="tags"><li>SolidWorks</li><li>Ansys</li><li>Hand calcs</li></ul></div></article>
+
+<article class="proj" style="grid-template-columns:minmax(0,1fr)"><div class="txt"><p class="sub">HyperRobotics VIP &#183; Team project</p><h3>IMPRIMIS self-driving robot</h3>
+<ul><li>Team autonomous vehicle for the Intelligent Ground Vehicle Competition.</li>
+<li>I helped with lidar setup, camera placement research, sensor mounts and test obstacles.</li>
+<li>Presented the team poster at the 2026 Virginia Robotics Symposium.</li></ul>
+<ul class="tags"><li>Python</li><li>ROS 2</li><li>Onshape</li><li>SolidWorks</li></ul></div></article>
+
+<article class="proj" style="grid-template-columns:minmax(0,1fr)"><div class="txt"><p class="sub">HyperRobotics VIP &#183; Team project</p><h3>Wearable robot controller (URC)</h3>
+<ul><li>Team project: a sleeve and glove that let a person control a robot with arm and hand motion.</li>
+<li>I helped with the version 3 design and the control sub-team's work.</li>
+<li>Wrote design change reports for the team to review.</li></ul>
+<ul class="tags"><li>SolidWorks</li><li>Onshape</li><li>ESP32</li></ul></div></article>
+</div>
+
+<article class="proj"><div class="main"><a href="img/tj_arch.jpg"><img style="object-fit:contain;aspect-ratio:16/9;height:auto;background:#fff" src="img/tj_arch.jpg" width="2000" height="1125" alt="Turbojet layout with station numbers"></a><div class="thumbs"><a href="img/tj_mollier.jpg"><img src="img/tj_mollier.jpg" style="object-fit:contain;background:#fff" alt="Real Brayton cycle on a Mollier diagram"></a><a href="img/tj_comp.jpg"><img src="img/tj_comp.jpg" style="object-fit:contain;background:#fff" alt="Compressor stage velocity triangles"></a><a href="img/tj_turb.jpg"><img src="img/tj_turb.jpg" style="object-fit:contain;background:#fff" alt="Turbine stage velocity triangles"></a></div></div>
+<div class="txt"><p class="sub">EGMN 585 Turbomachinery &#183; Summer 2026</p><h3>Turbojet cycle and blade design lecture</h3>
+<ul><li>Gave a 23-slide lecture on how a turbojet makes thrust, from the Brayton cycle down to the blade angles.</li>
+<li>Worked one engine end to end at Mach 0.8 and 10 km: 38.8 kN thrust, 42.8% thermal and 16.8% overall efficiency.</li>
+<li>Designed the first compressor stage and the one turbine stage that drives all ten with Euler's equation and velocity triangles, and checked de Haller, loading and reaction.</li></ul>
+<ul class="tags"><li>Thermodynamics</li><li>Turbomachinery</li><li>Velocity triangles</li></ul></div></article>
+<article class="proj"><div class="main"><a href="img/of_c0.jpg"><img style="object-fit:contain;aspect-ratio:16/9;height:auto;background:#fff" src="img/of_c0.jpg" width="2000" height="1125" alt="Measured flow coefficient for all 40 trials"></a><div class="thumbs"><a href="img/of_q.jpg"><img src="img/of_q.jpg" style="object-fit:contain;background:#fff" alt="Flow rate vs Reynolds number"></a><a href="img/of_asme.jpg"><img src="img/of_asme.jpg" style="object-fit:contain;background:#fff" alt="Measured vs ASME flow coefficient"></a></div></div>
+<div class="txt"><p class="sub">ENGR 315 Fluid Mechanics &#183; Spring 2026</p><h3>Orifice flow coefficient experiment</h3>
+<ul><li>Built a drain test rig from a 2-liter bottle with 8 drilled orifices and ran 40 timed trials.</li>
+<li>Measured an average flow coefficient of 0.615 &#177; 0.011, all within 5% of the ASME MFC-14M correlation.</li>
+<li>Set up the Excel workbook, checked it against a hand calculation and listed fixes for the timing error.</li></ul>
+<ul class="tags"><li>Experiment design</li><li>Excel</li><li>ASME MFC-14M</li></ul></div></article>
+<div class="small">
+<article class="proj"><div class="txt"><p class="sub">Ram Racing &#183; Team project</p><h3>Formula SAE race car</h3>
+<ul><li>I help make and assemble parts for the electric car.</li><li>Manual mill, lathe, welding and hand tools.</li></ul>
+<ul class="tags"><li>Mill</li><li>Lathe</li><li>Welding</li></ul></div></article>
+<article class="proj"><div class="txt"><p class="sub">Ansys course project</p><h3>Gearbox FEA</h3>
+<ul><li>Static structural analysis for peak stress and deflection.</li><li>Modal analysis with and without prestress. The gearbox runs far below its resonant speeds.</li></ul>
+<ul class="tags"><li>Ansys Workbench</li></ul></div></article>
+<article class="proj"><div class="txt"><p class="sub">Eagle Scout project</p><h3>School garden benches</h3>
+<ul><li>Planned and led the build of three wooden park benches for my elementary school.</li></ul>
+<ul class="tags"><li>Woodworking</li><li>Project lead</li></ul></div></article>
+</div></section>
+
+<section class="band sk" id="skills"><div><h2>Skills</h2>
+<div><h3>CAD and analysis</h3><p>SolidWorks, Onshape, Fusion 360, Siemens NX (learning), AutoCAD, Ansys, GD&amp;T, engineering drawings</p></div>
+<div><h3>Shop</h3><p>Manual mill and lathe, welding, 3D printing, laser cutting, soldering, woodworking</p></div>
+<div><h3>Code</h3><p>MATLAB, Python, ROS 2</p></div></div>
+<div><h2>Education</h2>
+<div><h3>Virginia Commonwealth University</h3><p>BS in Mechanical Engineering and Physics, minor in Aerospace Engineering. Expected 2028.</p></div>
+<div><h3>J. Sargeant Reynolds Community College</h3><p>AS in Mechanical Engineering.</p></div></div></section></main>
+<footer class="band end" id="contact"><h2>Contact</h2>
+<div><a href="mailto:connormasch@proton.me">connormasch@proton.me</a><br><a href="https://www.linkedin.com/in/connor-masch">linkedin.com/in/connor-masch</a><br><a href="https://github.com/ConnorMasch">github.com/ConnorMasch</a></div></footer>
+</body></html>
